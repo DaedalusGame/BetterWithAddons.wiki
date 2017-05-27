@@ -8,7 +8,7 @@ _Oh, the sweet blood, how it sings to me..._
 
 ## The Bannerman ##
 
-You know how mobs have this awesome feature that lets them wear banners in their helmet slot? Have you ever tried to drop a banner into your helmet slot? Yeah. How about we fix that. Simply shift-rightclick a banner to put it on your head. To instill courage in your fellow men, to ward off the foreign hordes.
+You know how mobs have this awesome feature that lets them wear banners in their helmet slot? Have you ever tried to drop a banner into your helmet slot? Yeah. How about we fix that. Simply shift-rightclick a placed banner to put it on your head. To instill courage in your fellow men, to ward off the foreign hordes.
 
 _...Bannerman Bill, Dadadadadadada..._
 
