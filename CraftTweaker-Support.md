@@ -50,3 +50,28 @@ hardness must be a float. The formula for the speed multiplier when harvesting s
 Food must be an integer for how much food is contained in the item when eaten by an Alicio Tree.  
 `mods.betterwithaddons.LureTree.add(<input>,food);`  
 `mods.betterwithaddons.LureTree.remove(<input>);`
+
+## HC Packing ##
+
+`mods.betterwithaddons.Packing.add(<output>,<input>);`  
+`mods.betterwithaddons.Packing.remove(<input>);`  
+
+## Ancestral Infuser ##
+
+Usage of `function` and `action` parameters is equivalent to regular crafting table recipes in crafttweaker.  
+`mods.betterwithaddons.Infuser.addShaped(<output>,[[<input1>,<input2>],[<input3>,<input4>]], spirits);`  
+`mods.betterwithaddons.Infuser.addShaped(<output>,[[<input1>,<input2>],[<input3>,<input4>]], spirits, function);`  
+`mods.betterwithaddons.Infuser.addShaped(<output>,[[<input1>,<input2>],[<input3>,<input4>]], spirits, function,action);`  
+`mods.betterwithaddons.Infuser.addShapedMirrored(<output>,[[<input1>,<input2>],[<input3>,<input4>]], spirits);`  
+`mods.betterwithaddons.Infuser.addShapedMirrored(<output>,[[<input1>,<input2>],[<input3>,<input4>]], spirits, function);`  
+`mods.betterwithaddons.Infuser.addShapedMirrored(<output>,[[<input1>,<input2>],[<input3>,<input4>]], spirits, function, action);`  
+`mods.betterwithaddons.Infuser.addShapeless(<output>,[<input1>,<input2>,<input3>,<input4>,...], spirits);`  
+`mods.betterwithaddons.Infuser.addShapeless(<output>,[<input1>,<input2>,<input3>,<input4>,...], spirits, function);`  
+`mods.betterwithaddons.Infuser.addShapeless(<output>,[<input1>,<input2>,<input3>,<input4>,...], spirits, function, action);`  
+`mods.betterwithaddons.Infuser.removeAll();`  
+`mods.betterwithaddons.Infuser.remove(output);`  
+
+Transmutation recipes are for throwing items onto the infuser.  
+`mods.betterwithaddons.Infuser.addTransmutation(<output>,<input>, spirits);`  
+`mods.betterwithaddons.Infuser.removeTransmutation(output);`  
+`mods.betterwithaddons.Infuser.removeAllTransmutation();`  
